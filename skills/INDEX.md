@@ -19,3 +19,5 @@
 | trans | translation | both | 自研 | 把英文 Markdown 文档翻译成中文，保留格式与代码块 |
 | read | learning | both | 自研 | 通读项目并生成七段式中文学习文档 READ.md |
 | update-readme | docs | both | 自研 | 根据提交信息与代码现状更新 README.md，没有则创建 |
+| resume-project | career | both | 自研 | 把代码项目加工成简历项目经历（可拷贝段落 + 岗位变体 + 面试深挖材料） |
+| logo | design | both | 自研 | 为项目生成 SVG logo 图标并插入 README 头部，支持用户附加设计意图 |
