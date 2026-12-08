@@ -21,3 +21,5 @@
 | update-readme | docs | both | 自研 | 根据提交信息与代码现状更新 README.md，没有则创建 |
 | resume-project | career | both | 自研 | 把代码项目加工成简历项目经历（可拷贝段落 + 岗位变体 + 面试深挖材料） |
 | logo | design | both | 自研 | 为项目生成 SVG logo 图标并插入 README 头部，支持用户附加设计意图 |
+| grill-me | productivity | both | https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md | 用户主动触发的拷问入口：对计划/设计/想法持续追问，直到达成共识 |
+| grilling | productivity | both | https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md | grill-me 背后的追问原语：按设计树逐轮提问，每题附推荐答案，事实自己查、决策交给用户 |
